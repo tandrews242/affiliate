@@ -1,0 +1,24 @@
+{
+  "name": "mybuyeradvocate",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MyBuyerAdvocate Phase 1: content site, recommendation engine, agent pipeline",
+  "scripts": {
+    "db:migrate": "node scripts/migrate.js",
+    "generate": "node scripts/run-pipeline.js",
+    "generate:mock": "cd pipeline && npx tsx src/run-and-persist.ts air-filters --publish --mock",
+    "build": "npm run build --prefix recommendation-service && npm run build --prefix pipeline && npm run build --prefix site",
+    "typecheck": "npm run typecheck --prefix recommendation-service && npm run typecheck --prefix site && npm run typecheck --prefix pipeline",
+    "lint": "npm run lint --prefix recommendation-service && npm run lint --prefix site && npm run lint --prefix pipeline",
+    "test": "npm run test --prefix recommendation-service",
+    "check": "npm run check --prefix recommendation-service && npm run check --prefix site && npm run check --prefix pipeline",
+    "check:recommendation-service": "npm run check --prefix recommendation-service",
+    "check:site": "npm run check --prefix site",
+    "check:pipeline": "npm run check --prefix pipeline"
+  },
+  "dependencies": {
+    "@clack/prompts": "^0.7.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.13.0"
+  }
+}

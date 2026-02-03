@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets (never commit)
+.env
+.env.local
+.env.*.local
+*.pem
+
+# Build and cache
+.next/
+out/
+dist/
+build/
+.turbo
+*.tsbuildinfo
+
+# Logs and OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# IDE and tools
+.idea/
+.vscode/
+.cursor/
+
+# Test and coverage
+coverage/
+.nyc_output/
+
+# Optional
+*.local
